@@ -259,6 +259,34 @@
       "highlights": [],
       "status": "available",
       "updatedAt": "2026-11-15T15:42:20.273Z"
+    },
+    {
+      "id": "facebook-1718965993094110",
+      "trim": "",
+      "vin": "",
+      "stockNumber": "",
+      "exterior": "",
+      "interior": "",
+      "featured": true,
+      "photos": [
+        "assets/cars/facebook/5e78d29c7728f3b0726224a05924a5b47d47a05ba740f6f1da6b6461842244d3.jpg",
+        "assets/cars/facebook/7fedca6dc2997da8b40f580179b6603359943e9468f9bcbf0b3dea61e49c02e2.jpg",
+        "assets/cars/facebook/c0444587c1226f1c3e4413b553b4312eab59ff5d48f4856538206a9d756aa481.jpg",
+        "assets/cars/facebook/7329c5f0b07b40743fcd838d21e0391570e1b0103dae4690de422fb762c2bbcc.jpg",
+        "assets/cars/facebook/1adce264714ebe025a0f93886a03f74dadab76a4e94bb2753927271b9f3847fc.jpg"
+      ],
+      "year": 2015,
+      "make": "Ford",
+      "model": "Fiesta",
+      "price": 4999,
+      "mileage": 58123,
+      "engine": "1.6L",
+      "drivetrain": "",
+      "transmission": "Automatic",
+      "description": "2015 Ford Fiesta \n1.6 L engine\nAutomatic transmission \n58,123 miles\n4 new tires \nNew oil change\nNew wipers \nSuper clean \n$4999.00\nCall Ronnie 606-568-5622",
+      "highlights": [],
+      "status": "available",
+      "updatedAt": "2026-12-04T21:52:16.776Z"
     }
   ]
 }
